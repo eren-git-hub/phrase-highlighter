@@ -1,0 +1,11 @@
+{
+  "name": "phrase-highlighter",
+  "owner": { "name": "eren-git-hub" },
+  "plugins": [
+    {
+      "name": "phrase-highlighter",
+      "source": "./",
+      "description": "Animierte Vibecoding-Phrasen und Pixelfiguren an der Chatbox"
+    }
+  ]
+}
